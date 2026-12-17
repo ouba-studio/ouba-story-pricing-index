@@ -1,0 +1,41 @@
+{
+  "name": "@ouba-studio/ouba-story-pricing-index",
+  "version": "1.0.0",
+  "description": "Open MIT JSON pricing dataset & annual cost calculator for serialized romance, short-drama, and choice-story apps (Dreame, GoodNovel, ReelShort, DramaBox, Pocket FM, Romance Club, Choices, Episode, Ouba).",
+  "type": "module",
+  "license": "MIT",
+  "author": "Ouba Studio <team@ouba.art>",
+  "homepage": "https://www.ouba.art/tools/reading-app-coin-cost-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ouba-studio/ouba-story-pricing-index.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ouba-studio/ouba-story-pricing-index/issues"
+  },
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./calculator": "./src/calculator.mjs",
+    "./dataset": "./data/pricing-2026-12.json"
+  },
+  "bin": {
+    "ouba-story-pricing-index": "./bin/ouba-story-pricing-index.mjs"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "webnovel",
+    "interactive-fiction",
+    "short-drama",
+    "romance-apps",
+    "pricing-dataset",
+    "open-data",
+    "nodejs",
+    "json"
+  ]
+}
